@@ -112,7 +112,8 @@ branding:
   color: "green"
 runs:
   using: "docker"
-  image: Dockerfile
+  # Built once from ./Dockerfile and pushed as ghcr.io/auto1-oss/kics-github-actions:v2.2.3-auto1.1 (OPS-27353)
+  image: docker://ghcr.io/auto1-oss/kics-github-actions@sha256:b069393208e6105910005b6fd92b19077663d6640c2dfc34cc6dd9dbd9cab575
   env:
     INPUT_TOKEN: ${{ inputs.token }}
     INPUT_OUTPUT_PATH: ${{ inputs.output_path }}
